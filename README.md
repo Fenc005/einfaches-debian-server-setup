@@ -6,7 +6,7 @@
 ### 2. Wichtige Tools herunterladen
 1. sudo
 	- installieren: `apt install sudo`
-	- **kurz zu punkt 3 (3.1) wechseln**
+	- **kurz zu hauptpunkt 3 (3.1) wechseln**
 	- und jetzt einfach über ssh zum computer verbinden und einrichtung dort fortfahren
 	- ```ssh <username>@<ip-addresse>```
 
