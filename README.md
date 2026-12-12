@@ -87,8 +87,8 @@
 - share-erstellen: `sudo nano /etc/samba/smb.conf`
 -  share am ende von file einfügen
 	```
-	[leafy_share]
-	path = /mnt/storage
+	[<share_name>]
+	path = /path/to/share
 	read only = no
 	guest ok = no
 	valid users = <username>
