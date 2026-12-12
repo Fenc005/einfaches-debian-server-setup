@@ -1,4 +1,4 @@
-# Debian-Setup
+# Debian-Server-Setup (docker, pihole, tailscale, smb-share)
 
 ### 1. Server update:
 - ```apt update && apt upgrade -y```
