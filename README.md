@@ -1,5 +1,8 @@
 # Debian-Server-Setup (docker, pihole, tailscale, smb-share)
 
+### 0. Debian boot stick erstellen und debian installieren
+- [Debian](https://www.debian.org/)
+
 ### 1. Server update:
 - ```apt update && apt upgrade -y```
 
@@ -105,6 +108,7 @@
 
 ### 8. Pi-hole einrichten
 - insallieren: ```sudo curl -sSL https://install.pi-hole.net | bash```
+- setup folgen
 - passwort ändern: ```sudo pihole setpassword```
 - bisschen einrichtung: 
 	- settings -> local dns records -> unter local dns records -> name (domain) und ip eingeben
