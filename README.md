@@ -58,7 +58,7 @@
 4. htop (task-manager)
 	- installieren: `sudo apt install htop`
 
-### 3. user zu sudo und docker gruppe hinzufügen
+### 3. User zu sudo und docker gruppe hinzufügen
 3.1. sudo gruppe einrichten
 - zu sudo gruppe hinzufügen: ```sudo usermod -aG sudo <username>```
 - dann aus root ausloggen, mit user einloggen und testen mit ```sudo apt update```
@@ -71,11 +71,11 @@
 - wieder einloggen
 - testen mit: ```docker ps -a```
 
-### 4. root user deaktivieren
+### 4. Root user deaktivieren
 - ausschalten: `sudo passwd -l root`
 - überprüfen: `sudo passwd -S root`
 
-### 5. user rechte einrichten
+### 5. User rechte einrichten
 1. docker ordner
 	- erstellen: `sudo mkdir /docker`
 
@@ -85,7 +85,7 @@
 	- `sudo chown -R 1000:1000 /docker`
 	- `sudo chown -R 1000:1000 /mnt/storage`
 
-### 6. samba einrichten
+### 6. Samba einrichten
 - smb-passwort setzen: `sudo smbpasswd -a <username>`
 - share-erstellen: `sudo nano /etc/samba/smb.conf`
 -  share am ende von file einfügen
@@ -113,7 +113,7 @@
 - bisschen einrichtung: 
 	- settings -> local dns records -> unter local dns records -> name (domain) und ip eingeben
 
-### 9. tailscale installieren
+### 9. Tailscale installieren
 - installieren: `curl -fsSL https://tailscale.com/install.sh | sh`
 - im tailscale admin dashboard: **key expiry** deaktivieren
 
