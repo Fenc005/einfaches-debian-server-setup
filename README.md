@@ -113,7 +113,7 @@
 - installieren: `curl -fsSL https://tailscale.com/install.sh | sh`
 - im tailscale admin dashboard: **key expiry** deaktivieren
 
-## Extra setup for laptops, dass man sie zuklappen kann und bildschirm aus ist
+## Extra setup für laptops, dass man sie zuklappen kann und bildschirm aus ist
 - config öffnen:
 	```
 	sudo nano /etc/systemd/logind.conf
